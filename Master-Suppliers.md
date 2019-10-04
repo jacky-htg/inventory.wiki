@@ -44,9 +44,16 @@ Example json of payload request :
 }
 ```
 ### Response
-Code | Text 
+HTTP Code | Text | Description
+--- | --- | ---
+200 | Status OK | Status OK
+400 | Bad Request | Bad request
+401 | Forbidden | Forbidden
+500 | Internal Server Error | unknown error
+404 | Not Found | Not Found
 
 ### Logic
+Make sure you filter the data. Supplier shown in the list of suppliers only belongs to the logged-in user. You can retrieve data of user login in context. You can use `ctx.Value(api.Ctx("auth)).(User)` in package of models. 
 
 ## <a name="create"></a>POST /suppliers
 
