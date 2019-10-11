@@ -55,6 +55,13 @@ HTTP Code | Status | Description
 401 | Forbidden | You don't have permission
 500 | Internal Server Error | some un-handle error in server 
 200 | OK | OK
+```
+{
+    "status_code": "REBEL-400",
+    "status_message": "Bad Request",
+    "data": null
+}
+```
 
 ```
 {
@@ -94,6 +101,13 @@ HTTP Code | Status | Description
 500 | Internal Server Error | some un-handle error in server 
 200 | OK | OK
 
+```
+{
+    "status_code": "REBEL-400",
+    "status_message": "Bad Request",
+    "data": null
+}
+```
 ```
 {
     "status_code": "REBEL-200",
